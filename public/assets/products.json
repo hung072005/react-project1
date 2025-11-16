@@ -1,0 +1,53 @@
+[
+  {
+    "id": "p001",
+    "name": "Giày Neo 3",
+    "category": "Nam",
+    "price": 2645000,
+    "image": "/h12.jpg",
+    "description": "Giày thể thao đa dụng, êm chân, phù hợp chạy bộ và đi hàng ngày."
+  },
+  
+  
+   {
+    "id": "p004",
+    "name": "Balo Thể Thao",
+    "category": "Unisex",
+    "price": 550000,
+    "image": "/c5.jpg",
+    "description": "Balo đa năng, nhiều ngăn, phù hợp  hoạt động thể thao."
+  },
+   {
+    "id": "p005",
+    "name": "Mũ Lưỡi Trai",
+    "category": "Unisex",
+    "price": 150000,
+    "image": "/h9.jpg",
+    "description": "Mũ lưỡi trai thời trang, bảo vệ khỏi nắng."
+  },
+    {
+    "id": "p006",
+    "name": "Đồng Hồ Thể Thao",
+    "category": "Unisex",
+    "price": 1200000,
+    "image": "/h5.webp",
+    "description": "Đồng hồ đa chức năng, chống nước, phù hợp cho  thể thao."
+  },
+   {
+    "id": "p007",
+    "name": "Túi Đeo Chéo",
+    "category": "Nữ",
+    "price": 300000,
+    "image": "/h6.jpg",
+    "description": "Túi đeo chéo nhỏ gọn, tiện lợi cho các hoạt động ngoài trời."
+  },
+  {
+    "id": "p008",
+    "name": "Giày Chạy Bộ",
+    "category": "Nữ",
+    "price": 2200000,
+    "image": "/h12.jpg",
+    "description": "Giày chạy bộ nhẹ, êm chân, hỗ trợ tốt cho đôi chân."
+  }
+  
+]
